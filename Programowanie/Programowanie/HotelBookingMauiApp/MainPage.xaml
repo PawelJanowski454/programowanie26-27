@@ -1,0 +1,52 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="HotelBookingMauiApp.MainPage"
+             BackgroundColor="MintCream">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="15">
+
+            <Label Text="Rezerwacja pokoju" />
+
+            <Label Text="Imię i nazwisko" />
+            <Entry x:Name="EntryImie" />
+
+            <Label Text="Adres e-mail" />
+            <Entry x:Name="EntryEmail" />
+
+            <Label Text="Data przyjazdu" TextColor="Black" />
+            <DatePicker x:Name="DatePickerPrzyjazd" TextColor="Red" />
+
+            <Label Text="Liczba nocy" />
+            <HorizontalStackLayout>
+                <Stepper x:Name="StepperNoce" Minimum="1" Maximum="14" Value="1" />
+                <Label Text="{Binding Source={x:Reference StepperNoce}, Path=Value}" />
+            </HorizontalStackLayout>
+
+            <Label Text="Liczba osób" />
+            <HorizontalStackLayout>
+                <Stepper x:Name="StepperOsoby" Minimum="1" Maximum="4" Value="1" />
+                <Label Text="{Binding Source={x:Reference StepperOsoby}, Path=Value}" />
+            </HorizontalStackLayout>
+
+            <Label Text="Rodzaj pokoju" />
+            <Picker x:Name="PickerPokoj" />
+
+            <HorizontalStackLayout>
+                <Label Text="Śniadanie" />
+                <Switch x:Name="SwitchSniadanie" />
+            </HorizontalStackLayout>
+
+            <HorizontalStackLayout>
+                <CheckBox x:Name="CheckBoxParking" />
+                <Label Text="Miejsce parkingowe" />
+            </HorizontalStackLayout>
+
+            <Button Text="Oblicz koszt" Clicked="OnObliczKlik" />
+
+            <Label x:Name="LabelPodsumowanie" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

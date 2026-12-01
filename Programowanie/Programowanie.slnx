@@ -26,6 +26,9 @@
   <Folder Name="/C#/07. Zadanie2/">
     <Project Path="PolymorphismTask/PolymorphismTask.csproj" Id="0d965a7d-74b0-4d76-a8a4-c585cbda421b" />
   </Folder>
+  <Folder Name="/C#/08. Zadanie3/">
+    <Project Path="Tasksecond/Tasksecond.csproj" Id="fd12ea3f-8a66-4de4-b000-cfe95456a0ba" />
+  </Folder>
   <Folder Name="/C++/" />
   <Folder Name="/C++/Strukturalne/" />
   <Folder Name="/C++/Strukturalne/01. Basics/">
