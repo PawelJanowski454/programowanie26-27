@@ -1,27 +1,32 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
-
 namespace Tasksecond
 {
-    internal class Pilot : Urzadzenie
+    internal class Pilot
     {
-        public Urzadzenie urzadzenie1;
-        
+        private Urzadzenie urzadzenie1;
 
-        public Pilot(Urzadzenie urzadzenie1, bool power) : base(power)
+        public Pilot(Urzadzenie urzadzenie1)
         {
             this.urzadzenie1 = urzadzenie1;
         }
-        public override void ZwiekszUstawienie()
-        {
-            urzadzenie1.ZwiekszUstawienie();
-        }
-        
+
         public void WybierzUrzadzenie(Urzadzenie u)
         {
             urzadzenie1 = u;
         }
 
+        public void Wlacz()
+        {
+            urzadzenie1.Wlacz();
+        }
+
+        public void Wylacz()
+        {
+            urzadzenie1.Wylacz();
+        }
+
+        public void Zwieksz()
+        {
+            urzadzenie1.ZwiekszUstawienie();
+        }
     }
 }
