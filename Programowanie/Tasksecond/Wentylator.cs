@@ -12,6 +12,10 @@ namespace Tasksecond
 
         }
         protected int level = 1;
+        public int Level
+        {
+            get { return level; }
+        }
         public override void ZwiekszUstawienie()
         {
             if (power == true)
