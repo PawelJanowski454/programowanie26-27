@@ -11,6 +11,10 @@ namespace Tasksecond
 
         }
         protected int brightness = 25;
+        public int Brightness
+        {
+            get { return brightness; }
+        }
 
         public override void ZwiekszUstawienie()
         {
